@@ -1,0 +1,30 @@
+{
+  "produtibilidade_pre_teste_usinas": 86,
+  "python": "3.14.7",
+  "plataforma": "Windows-10-10.0.19045-SP0",
+  "processador": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+  "nucleos_logicos": 20,
+  "torch": "2.15.0+cpu",
+  "numpy": "2.5.2",
+  "pandas": "3.0.5",
+  "scipy": "1.18.1",
+  "pennylane": "0.45.1",
+  "memoria_gb": 31.8,
+  "resultados_fase2": {
+    "pre_registro_criado_em": "2026-11-12 18:44:45",
+    "pre_registro_sha256": "2ad4b5489c8145f69a54e81b45ef7f7de8b0142de875b8eddc261a1989ddb0f7",
+    "primeira_bacia_concluida": "2026-11-12 19:42:28",
+    "ultima_bacia_concluida": "2026-11-13 05:57:55",
+    "bacias_concluidas": 156
+  },
+  "resultados_fase2_p3v3": {
+    "pre_registro_criado_em": "2026-11-14 11:16:12",
+    "pre_registro_sha256": "36372a1780bb2469bac9575d35347eaab0cfad3394035c957f171efe9469b0e3",
+    "primeira_bacia_concluida": "2026-11-14 11:47:23",
+    "ultima_bacia_concluida": "2026-11-14 19:15:51",
+    "bacias_concluidas": 156
+  },
+  "sha256_resultados_corrigido.csv": "bebb39d0c14ef3497374637b82cc399a19b95a105113b155c85adb94bc3b81a9",
+  "sha256_resultados.csv": "8c57de454361618411f75930043727686a5099a29e910a5e0282c25e4108273c",
+  "validacao_gradientes_max_dif": 1.640385537848843e-06
+}

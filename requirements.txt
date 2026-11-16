@@ -1,0 +1,8 @@
+numpy
+pandas
+scipy
+torch
+openpyxl
+matplotlib
+pennylane  # only for validating the simulator
+pyarrow    # optional, to read ONS parquet files

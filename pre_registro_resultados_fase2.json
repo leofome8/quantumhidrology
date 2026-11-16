@@ -1,0 +1,42 @@
+{
+  "criado_em": "2026-11-12 18:44:45",
+  "regras": {
+    "unidade_de_analise": "bacia (média entre sementes); células semente-bacia não são tratadas como independentes",
+    "metrica_primaria": "NSE no período de teste, escala original (m3/s)",
+    "metricas_secundarias": [
+      "KGE",
+      "logNSE",
+      "skill sobre climatologia",
+      "MAE nos meses abaixo do Q10"
+    ],
+    "comparacao_principal": "diferença quântico menos gêmeo clássico, dentro de cada par",
+    "teste": "Wilcoxon pareado sobre as diferenças por bacia, bicaudal",
+    "multiplicidade": "Benjamini-Hochberg, q = 0.05, sobre todos os pares x cortes de histórico",
+    "efeito": "correlação rank-biserial e mediana da diferença com IC 95% por bootstrap de bacias (2000 réplicas)",
+    "equivalencia": "TOST com margem de 0.02 de NSE; 'empate' só se TOST rejeitar",
+    "vitoria": "só se significativa após BH E sobreviver aos três eixos (otimizador, orçamento 4x, alcance)",
+    "selecao_de_configuracao": "pelo MSE de validação com semente 0; nunca pelo teste",
+    "ablacao_emaranhamento": "usa a melhor configuração do braço quântico completo, sem nova busca",
+    "afirmacoes": "ancoradas em distribuições entre sementes, nunca no melhor modelo individual"
+  },
+  "parametros": {
+    "L": 24,
+    "H": 1,
+    "fim_treino": "2004-12",
+    "inicio_teste": "2005-01",
+    "fim_teste": "2024-12",
+    "anos_treino": [
+      5,
+      10,
+      20
+    ],
+    "sementes": 10,
+    "orcamento": 15,
+    "max_epocas": 300,
+    "paciencia": 30,
+    "lote": 64,
+    "passos_qrc": 24,
+    "max_lacuna_meses": 1,
+    "versao_desenho": "fase2: QRC janela/dissipativo + QLSTM_FOURIER"
+  }
+}
