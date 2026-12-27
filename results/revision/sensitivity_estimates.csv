@@ -1,0 +1,145 @@
+analysis,anos,hyb,comp,est,lo,hi
+Main analysis,5,QLSTM,LSTM,-0.029,-0.046,-0.013
+Main analysis,5,QLSTM,Fourier-LSTM,-0.011,-0.03,0.007
+Main analysis,5,QLSTM,no CNOT,-0.017,-0.031,-0.002
+Main analysis,5,HQNN,MLP,-0.286,-0.334,-0.245
+Main analysis,5,HQNN,RFF,0.005,-0.011,0.02
+Main analysis,5,HQNN,no CNOT,0.013,-0.006,0.032
+Main analysis,5,QRC,ESN,-0.14,-0.163,-0.12
+Main analysis,5,QRC,no CNOT,-0.01,-0.019,-0.003
+Main analysis,10,QLSTM,LSTM,-0.005,-0.012,0.002
+Main analysis,10,QLSTM,Fourier-LSTM,0.012,0.006,0.016
+Main analysis,10,QLSTM,no CNOT,-0.0007,-0.006,0.005
+Main analysis,10,HQNN,MLP,-0.327,-0.357,-0.291
+Main analysis,10,HQNN,RFF,-0.039,-0.058,-0.02
+Main analysis,10,HQNN,no CNOT,-0.024,-0.048,-0.001
+Main analysis,10,QRC,ESN,-0.055,-0.072,-0.04
+Main analysis,10,QRC,no CNOT,-0.002,-0.008,0.003
+Main analysis,20,QLSTM,LSTM,-0.00082,-0.005,0.002
+Main analysis,20,QLSTM,Fourier-LSTM,0.017,0.014,0.022
+Main analysis,20,QLSTM,no CNOT,-0.002,-0.005,0.00027000000000000006
+Main analysis,20,HQNN,MLP,-0.283,-0.3,-0.266
+Main analysis,20,HQNN,RFF,-0.039,-0.052,-0.026
+Main analysis,20,HQNN,no CNOT,-0.071,-0.091,-0.051
+Main analysis,20,QRC,ESN,-0.041,-0.049,-0.033
+Main analysis,20,QRC,no CNOT,-0.002,-0.007,0.003
+Second time origin,5,QLSTM,LSTM,-0.02,-0.049,0.003
+Second time origin,5,QLSTM,Fourier-LSTM,0.005,-0.016,0.022
+Second time origin,5,QLSTM,no CNOT,-0.041,-0.062,-0.02
+Second time origin,5,HQNN,MLP,-0.246,-0.294,-0.2
+Second time origin,5,HQNN,RFF,0.073,0.056,0.089
+Second time origin,5,HQNN,no CNOT,0.069,0.051,0.085
+Second time origin,5,QRC,ESN,-0.106,-0.137,-0.073
+Second time origin,5,QRC,no CNOT,-0.013,-0.023,-0.003
+Second time origin,10,QLSTM,LSTM,-0.00078,-0.012,0.009
+Second time origin,10,QLSTM,Fourier-LSTM,0.016,0.005,0.026
+Second time origin,10,QLSTM,no CNOT,-0.009,-0.018,-0.001
+Second time origin,10,HQNN,MLP,-0.37,-0.41,-0.332
+Second time origin,10,HQNN,RFF,0.05,0.03,0.068
+Second time origin,10,HQNN,no CNOT,0.041,0.016,0.065
+Second time origin,10,QRC,ESN,-0.068,-0.104,-0.026
+Second time origin,10,QRC,no CNOT,-0.016,-0.024,-0.008
+Second time origin,20,QLSTM,LSTM,-0.005,-0.011,0.0008500000000000001
+Second time origin,20,QLSTM,Fourier-LSTM,0.01,0.004,0.016
+Second time origin,20,QLSTM,no CNOT,-0.00042,-0.006,0.004
+Second time origin,20,HQNN,MLP,-0.31,-0.336,-0.287
+Second time origin,20,HQNN,RFF,-0.024,-0.044,-0.005
+Second time origin,20,HQNN,no CNOT,-0.064,-0.087,-0.045
+Second time origin,20,QRC,ESN,-0.041,-0.057,-0.027
+Second time origin,20,QRC,no CNOT,-0.004,-0.008,0.0005400000000000001
+Similarity groups,5,QLSTM,LSTM,-0.014,-0.038,-0.00041
+Similarity groups,5,QLSTM,Fourier-LSTM,0.007,-0.022,0.02
+Similarity groups,5,QLSTM,no CNOT,-0.008,-0.032,0.007
+Similarity groups,5,HQNN,MLP,-0.327,-0.391,-0.286
+Similarity groups,5,HQNN,RFF,0.023,-0.009,0.031
+Similarity groups,5,HQNN,no CNOT,0.031,-0.002,0.047
+Similarity groups,5,QRC,ESN,-0.128,-0.172,-0.098
+Similarity groups,5,QRC,no CNOT,-0.005,-0.016,0.00017
+Similarity groups,10,QLSTM,LSTM,-0.008,-0.012,0.003
+Similarity groups,10,QLSTM,Fourier-LSTM,0.014,0.009,0.016
+Similarity groups,10,QLSTM,no CNOT,0.002,-0.005,0.007
+Similarity groups,10,HQNN,MLP,-0.34,-0.381,-0.32
+Similarity groups,10,HQNN,RFF,-0.031,-0.084,-0.016
+Similarity groups,10,HQNN,no CNOT,0.011,-0.04,0.025
+Similarity groups,10,QRC,ESN,-0.063,-0.07,-0.029
+Similarity groups,10,QRC,no CNOT,-0.006,-0.008,0.004
+Similarity groups,20,QLSTM,LSTM,0.0005400000000000001,-0.004,0.003
+Similarity groups,20,QLSTM,Fourier-LSTM,0.016,0.012,0.019
+Similarity groups,20,QLSTM,no CNOT,-0.001,-0.004,0.002
+Similarity groups,20,HQNN,MLP,-0.287,-0.306,-0.264
+Similarity groups,20,HQNN,RFF,-0.036,-0.057,-0.014
+Similarity groups,20,HQNN,no CNOT,-0.069,-0.101,-0.03
+Similarity groups,20,QRC,ESN,-0.034,-0.051,-0.031
+Similarity groups,20,QRC,no CNOT,-0.007,-0.011,-0.001
+River basins,5,QLSTM,LSTM,-0.03,-0.055,0.0009400000000000001
+River basins,5,QLSTM,Fourier-LSTM,0.015,-0.025,0.027
+River basins,5,QLSTM,no CNOT,-0.011,-0.039,0.007
+River basins,5,HQNN,MLP,-0.328,-0.406,-0.076
+River basins,5,HQNN,RFF,0.024,-0.027,0.046
+River basins,5,HQNN,no CNOT,0.037,-0.006,0.045
+River basins,5,QRC,ESN,-0.111,-0.187,-0.083
+River basins,5,QRC,no CNOT,-0.01,-0.016,0.002
+River basins,10,QLSTM,LSTM,-0.007,-0.017,0.016
+River basins,10,QLSTM,Fourier-LSTM,0.014,0.00062,0.017
+River basins,10,QLSTM,no CNOT,-0.00059,-0.007,0.009
+River basins,10,HQNN,MLP,-0.324,-0.39,-0.246
+River basins,10,HQNN,RFF,-0.058,-0.1,0.021
+River basins,10,HQNN,no CNOT,-0.023,-0.05,0.028
+River basins,10,QRC,ESN,-0.063,-0.077,-0.028
+River basins,10,QRC,no CNOT,-0.001,-0.009,0.005
+River basins,20,QLSTM,LSTM,0.00012,-0.004,0.005
+River basins,20,QLSTM,Fourier-LSTM,0.015,0.012,0.019
+River basins,20,QLSTM,no CNOT,-8.800000000000001e-05,-0.004,0.002
+River basins,20,HQNN,MLP,-0.295,-0.308,-0.241
+River basins,20,HQNN,RFF,-0.051,-0.068,0.005
+River basins,20,HQNN,no CNOT,-0.042,-0.131,-0.01
+River basins,20,QRC,ESN,-0.038,-0.051,-0.029
+River basins,20,QRC,no CNOT,0.00036,-0.012,-0.00073
+Without selection seed,5,QLSTM,LSTM,-0.035,-0.052,-0.016
+Without selection seed,5,QLSTM,Fourier-LSTM,-0.015,-0.036,0.005
+Without selection seed,5,QLSTM,no CNOT,-0.022,-0.038,-0.005
+Without selection seed,5,HQNN,MLP,-0.281,-0.329,-0.24
+Without selection seed,5,HQNN,RFF,-0.002,-0.018,0.014
+Without selection seed,5,HQNN,no CNOT,0.015,-0.007,0.035
+Without selection seed,5,QRC,ESN,-0.139,-0.161,-0.118
+Without selection seed,5,QRC,no CNOT,-0.008,-0.016,-0.00034
+Without selection seed,10,QLSTM,LSTM,-0.004,-0.011,0.003
+Without selection seed,10,QLSTM,Fourier-LSTM,0.012,0.006,0.017
+Without selection seed,10,QLSTM,no CNOT,5.4000000000000005e-05,-0.006,0.005
+Without selection seed,10,HQNN,MLP,-0.333,-0.361,-0.294
+Without selection seed,10,HQNN,RFF,-0.045,-0.064,-0.026
+Without selection seed,10,HQNN,no CNOT,-0.027,-0.049,-0.003
+Without selection seed,10,QRC,ESN,-0.059,-0.075,-0.044
+Without selection seed,10,QRC,no CNOT,-0.002,-0.007,0.003
+Without selection seed,20,QLSTM,LSTM,0.00025,-0.003,0.003
+Without selection seed,20,QLSTM,Fourier-LSTM,0.016,0.013,0.02
+Without selection seed,20,QLSTM,no CNOT,-0.001,-0.004,0.001
+Without selection seed,20,HQNN,MLP,-0.291,-0.309,-0.274
+Without selection seed,20,HQNN,RFF,-0.046,-0.06,-0.03
+Without selection seed,20,HQNN,no CNOT,-0.076,-0.097,-0.055
+Without selection seed,20,QRC,ESN,-0.042,-0.049,-0.034
+Without selection seed,20,QRC,no CNOT,-0.0009199999999999999,-0.006,0.004
+Median over seeds,5,QLSTM,LSTM,0.010891809700603078,-0.0008847093665890008,0.022551229547897674
+Median over seeds,5,QLSTM,Fourier-LSTM,0.019915710464135622,0.00642514547716475,0.03093264573550256
+Median over seeds,5,QLSTM,no CNOT,0.014043431522803166,0.0052996875500018244,0.023374572284430822
+Median over seeds,5,HQNN,MLP,-0.2793351397744994,-0.33046684113269825,-0.24172026055730483
+Median over seeds,5,HQNN,RFF,0.0096053179016897,-0.0066731070381731,0.0243891615219699
+Median over seeds,5,HQNN,no CNOT,0.00699413711760262,-0.01449713522599745,0.026280700611424547
+Median over seeds,5,QRC,ESN,-0.13346917130697128,-0.1523143354032432,-0.11311614519165089
+Median over seeds,5,QRC,no CNOT,-0.007844902400061176,-0.013947070308871245,-0.002485399661118059
+Median over seeds,10,QLSTM,LSTM,-0.004274351606182086,-0.0108834652155762,0.002000287513189413
+Median over seeds,10,QLSTM,Fourier-LSTM,0.014808691915213352,0.009637677725096064,0.01988369307946809
+Median over seeds,10,QLSTM,no CNOT,0.005139728931336431,-0.0006178793750037936,0.010271708463680487
+Median over seeds,10,HQNN,MLP,-0.30362157061527895,-0.3395146792990319,-0.2662757610397821
+Median over seeds,10,HQNN,RFF,-0.030697364601116373,-0.05014493214174437,-0.012359267962826501
+Median over seeds,10,HQNN,no CNOT,-0.010403755521702104,-0.03313242351865332,0.011207719204369773
+Median over seeds,10,QRC,ESN,-0.05053679311606528,-0.06473517034941663,-0.03838234017095635
+Median over seeds,10,QRC,no CNOT,-0.0008090660183429914,-0.004213728536047225,0.0031992838458509997
+Median over seeds,20,QLSTM,LSTM,0.0012390179978068183,-0.0017419800539841253,0.004592523511568315
+Median over seeds,20,QLSTM,Fourier-LSTM,0.015991064513095066,0.01313071331289573,0.01959269594601396
+Median over seeds,20,QLSTM,no CNOT,0.0017409274936983007,-0.0006204370793469419,0.003963047560913123
+Median over seeds,20,HQNN,MLP,-0.27068476270593145,-0.2904081204579015,-0.2516897481038245
+Median over seeds,20,HQNN,RFF,-0.038346924887757386,-0.053781905584625006,-0.023515549515920147
+Median over seeds,20,HQNN,no CNOT,-0.06968103322608507,-0.08976248815459463,-0.05062879190555238
+Median over seeds,20,QRC,ESN,-0.04005185502496883,-0.0468188943543204,-0.0331221147053793
+Median over seeds,20,QRC,no CNOT,-0.0024712120117273487,-0.00624602547801471,0.001343794881169466

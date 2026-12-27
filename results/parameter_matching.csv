@@ -1,0 +1,25 @@
+par,qubits,camadas,quantico,params_quantico,gemeo,params_gemeo,razao,tamanho_gemeo
+P1,4,1,QLSTM,165,LSTM,149,0.903,Hc=4 (alvo 165)
+P1,4,1,QLSTM,165,QLSTM_FOURIER,149,0.903,M=3 (alvo 165)
+P2,4,1,HQNN,125,MLP,127,1.016,h=3 (alvo 125)
+P2,4,1,HQNN,125,FOURIER,125,1.0,"M=8, K=1 (alvo 125)"
+P1,4,2,QLSTM,213,LSTM,206,0.967,Hc=5 (alvo 213)
+P1,4,2,QLSTM,213,QLSTM_FOURIER,213,1.0,M=5 (alvo 213)
+P2,4,2,HQNN,137,MLP,139,1.015,h=5 (alvo 137)
+P2,4,2,HQNN,137,FOURIER,137,1.0,"M=14, K=2 (alvo 137)"
+P1,6,1,QLSTM,307,LSTM,271,0.883,Hc=6 (alvo 307)
+P1,6,1,QLSTM,307,QLSTM_FOURIER,283,0.922,M=4 (alvo 307)
+P2,6,1,HQNN,187,MLP,187,1.0,h=3 (alvo 187)
+P2,6,1,HQNN,187,FOURIER,187,1.0,"M=12, K=1 (alvo 187)"
+P1,6,2,QLSTM,379,LSTM,344,0.908,Hc=7 (alvo 379)
+P1,6,2,QLSTM,379,QLSTM_FOURIER,379,1.0,M=6 (alvo 379)
+P2,6,2,HQNN,205,MLP,203,0.99,h=5 (alvo 205)
+P2,6,2,HQNN,205,FOURIER,205,1.0,"M=21, K=2 (alvo 205)"
+P1,6,3,QLSTM,451,LSTM,425,0.942,Hc=8 (alvo 451)
+P1,6,3,QLSTM,451,QLSTM_FOURIER,427,0.947,M=7 (alvo 451)
+P2,6,3,HQNN,223,MLP,219,0.982,h=7 (alvo 223)
+P2,6,3,HQNN,223,FOURIER,223,1.0,"M=30, K=3 (alvo 223)"
+P3,4,-,QRC,43,ESN,43,1.0,R=4: leitura de 40+2 features nos dois
+P3,4,-,QRC,83,ESN,83,1.0,R=8: leitura de 80+2 features nos dois
+P3,6,-,QRC,87,ESN,87,1.0,R=4: leitura de 84+2 features nos dois
+P3,6,-,QRC,171,ESN,171,1.0,R=8: leitura de 168+2 features nos dois

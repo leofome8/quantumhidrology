@@ -1,0 +1,9 @@
+pasta,arquivo,ajustes,horas_cpu
+resultados_fase2,resultados.csv,52416,96.0
+resultados_fase2,busca.csv,56160,107.3
+resultados_fase2_p3v2,resultados.csv,14976,59.3
+resultados_fase2_p3v2,busca.csv,14040,61.0
+resultados_fase2_p3v3,resultados.csv,14976,88.3
+resultados_fase2_p3v3,busca.csv,14040,60.6
+resultados_robustez_hqnn,resultados.csv,2400,0.6
+resultados_robustez_hqnn,busca.csv,10800,2.8

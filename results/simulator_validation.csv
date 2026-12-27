@@ -1,0 +1,25 @@
+circuito,qubits,camadas,emaranhamento,max_dif_abs
+HQNN re-uploading,4,1,True,3.534455340625797e-07
+QLSTM (porta f),4,1,True,4.041281932432028e-07
+HQNN re-uploading,4,1,False,5.105815832351368e-07
+QLSTM (porta f),4,1,False,2.8927449291504814e-07
+QRC matriz densidade (gama=0),4,1,True,2.5267994951949646e-07
+QRC matriz densidade (gama=0),4,1,False,5.786474612801129e-07
+HQNN re-uploading,4,2,True,2.665273082236297e-07
+QLSTM (porta f),4,2,True,2.1274163830575787e-07
+HQNN re-uploading,4,2,False,3.4186398800706286e-07
+QLSTM (porta f),4,2,False,3.4443003138484585e-07
+QRC matriz densidade (gama=0),4,2,True,4.886700687434242e-07
+QRC matriz densidade (gama=0),4,2,False,7.056752399092758e-07
+HQNN re-uploading,6,2,True,4.639701035591415e-07
+QLSTM (porta f),6,2,True,4.5372728535442164e-07
+HQNN re-uploading,6,2,False,7.115060914886229e-07
+QLSTM (porta f),6,2,False,7.245870420335976e-07
+QRC matriz densidade (gama=0),6,2,True,3.6493039073937084e-07
+QRC matriz densidade (gama=0),6,2,False,8.907159104731832e-07
+HQNN re-uploading,6,3,True,3.2748825384842917e-07
+QLSTM (porta f),6,3,True,5.316895168583358e-07
+HQNN re-uploading,6,3,False,7.31248584795452e-07
+QLSTM (porta f),6,3,False,4.361380785411484e-07
+QRC matriz densidade (gama=0),6,3,True,5.717521469050801e-07
+QRC matriz densidade (gama=0),6,3,False,1.376802103436603e-06

@@ -1,6 +1,6 @@
 # quantumhidrology
 
-Code, decision rules and results for the paper "Hybrid Quantum–Classical Models for Monthly Reservoir Inflow Forecasting: A Parameter-Matched Benchmark across 156 Brazilian Reservoirs" (submitted to *Water*).
+Code, decision rules, data and results for the paper "Hybrid Quantum–Classical Models for Monthly Reservoir Inflow Forecasting: A Parameter-Matched Benchmark across 156 Brazilian Gauging Stations", *Water* (MDPI), 2026.
 
 The study compares three hybrid quantum–classical model families with classical twins of the same size, trained under the same search space, budget and protocol, on monthly natural inflows to 156 reservoirs of the Brazilian National Interconnected System.
 
@@ -15,44 +15,38 @@ Each hybrid is also run without entangling gates. References: monthly climatolog
 ## Contents
 
 ```
-decision_rules.json            rules registered before the runs
-pre_registro_*.json            registration files with timestamps (main run and reservoir rerun)
-environment.json               software versions, hardware and checksums
-code/hqaudit.py                data handling, state-vector simulator, models, search, statistics, energy conversion
-code/rodar_fase2.py            main run (all basins, three training lengths, 10 seeds)
-code/refazer_p3.py             rerun of the reservoir pair with the unstandardised ridge readout
-code/rodar_robustez_hqnn.py    fourfold budget ablation for the HQNN on 20 basins
-code/obter_produtibilidade.py  downloads daily ENA by reservoir from the ONS open data portal and estimates plant productivity
-code/make_relatorio_fase2.py   builds the Jupyter report
-code/make_figures.py           reproduces the figures of the paper
-code/refazer_previsoes.py      regenerates the monthly test forecasts with the selected configurations
-code/rodar_origem2015.py       second time origin (training to Dec 2014, test 2015-2024)
-code/rodar_normalizacao.py     standardisation fitted on the weight-estimation block only
-code/dados_revisao.py          river basins, coordinates, river-basin inference, environment and accounting
-data/                          stations (codes, river basin, coordinates), descriptors, similarity groups, gauge-to-plant mapping, plant productivity
-results/fits_main.csv.gz       one row per fitted model (52,416 rows)
-results/fits_hqnn_budget_ablation.csv
-results/registered_tests.csv   paired tests on NSE
-results/energy_*.csv           energy conversion
-results/supplementary/         tables behind Supplementary Tables S1-S13
-results/fit_accounting.csv     fits and CPU-hours of every run
-figures/
+decision_rules.json                     rules registered before the runs
+pre_registro_*.json                     registration files with timestamps (main run and reservoir rerun)
+environment.json                        software versions, hardware and checksums
+code/verify_protocol_hash.py            recomputes the SHA-256 of the registered rules and parameters
+code/obter_produtibilidade.py           downloads daily ENA by reservoir from the ONS open data portal and estimates plant productivity
+code/metricas_mape.py                   percentage errors from stored monthly forecasts
+data/vazoes_mensais.csv                 monthly natural inflows of the 161 ONS gauging points, 1931-2024
+data/meses_imputados.csv                months filled by interpolation
+data/completude_postos.csv              completeness of each gauging point
+data/descritores.csv                    hydrological descriptors of each station
+data/estacoes.csv                       stations with code, river basin and gauge-to-plant mapping
+data/produtibilidade_*.csv, RESERVATORIOS.csv   plant productivity (test period, 2000-2004, ONS register)
+results/fits_main.csv.gz                one row per fitted model of the main run (52,416 rows)
+results/configuration_search.csv.gz     validation MSE of every configuration evaluated in the search
+results/parameter_matching.csv          trainable parameters or readout dimension of each configuration
+results/fit_accounting.csv              fits and CPU-hours of every run
+results/simulator_validation.csv        state-vector simulator against PennyLane
+results/energy_*.csv                    aggregated ENA errors by seed, summaries, tests and refit reconciliation
+results/second_origin/                  fits and registered tests at the second time origin (training to Dec 2014, test 2015-2024)
+results/supplementary/                  comparisons without the selection seed
+results/revision/                       river-basin tests, alternative productivities, standardisation statistics, validation and test metrics, sensitivity estimates
+figures/                                figures of the paper and of the supplementary material
+paper/supplementary_materials.pdf       Supplementary Tables S1-S16 and Figure S1
 ```
+
+The registered rules can be checked with `python code/verify_protocol_hash.py pre_registro_resultados_fase2.json`, which prints `2ad4b5489c8145f69a54e81b45ef7f7de8b0142de875b8eddc261a1989ddb0f7` for the main run.
 
 Code comments and some column names are in Portuguese (`bacia` = basin, `braco` = arm, `semente` = seed, `anos_treino` = training years, `par` = pair).
 
-## Reproducing
+## Reproducing the statistics
 
-```
-pip install -r requirements.txt
-python code/rodar_fase2.py --xlsx <ONS daily inflow workbook 1931-2024>
-python code/refazer_p3.py
-python code/rodar_robustez_hqnn.py
-python code/obter_produtibilidade.py
-python code/make_figures.py
-```
-
-The natural inflow workbook is distributed by the ONS. The final fits of the main run add up to about 177 CPU-hours, without the search.
+The registered statistics (paired Wilcoxon tests with Benjamini-Hochberg correction, Hodges-Lehmann estimates with bootstrap intervals and TOST equivalence tests) can be recomputed from `results/fits_main.csv.gz` by averaging the 10 seeds of each station, training length and arm. The final fits of the main run add up to about 177 CPU-hours, without the search.
 
 ## Data sources
 
